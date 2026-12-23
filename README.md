@@ -97,7 +97,7 @@ I work with both **international and local clients**, delivering custom software
 
 📧 Email: rajbaliofficial@gmail.com
 
-🌐 Portfolio: Coming Soon
+🌐 Portfolio: https://rajbali.vercel.app/
 
 ---
 
